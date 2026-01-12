@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Personality Quiz</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+    <h1>Personality Quiz</h1>
+    <p class="subtitle">Answer honestly to discover your inner personality</p>
+
+    <form id="quizForm">
+
+        <!-- Question Template -->
+        <div class="question">
+            <h3>1. How do you react when something goes wrong?</h3>
+            <label><input type="radio" name="q1" value="anger"> I get irritated quickly</label>
+            <label><input type="radio" name="q1" value="calm"> I stay calm and think</label>
+            <label><input type="radio" name="q1" value="sadness"> I feel discouraged</label>
+        </div>
+
+        <div class="question">
+            <h3>2. What motivates you the most?</h3>
+            <label><input type="radio" name="q2" value="passion"> My goals and dreams</label>
+            <label><input type="radio" name="q2" value="happiness"> Enjoying life</label>
+            <label><input type="radio" name="q2" value="mysterious"> Understanding the unknown</label>
+        </div>
+
+        <div class="question">
+            <h3>3. How do people describe you?</h3>
+            <label><input type="radio" name="q3" value="happiness"> Cheerful</label>
+            <label><input type="radio" name="q3" value="mysterious"> Hard to read</label>
+            <label><input type="radio" name="q3" value="calm"> Relaxed</label>
+        </div>
+
+        <div class="question">
+            <h3>4. How do you handle stress?</h3>
+            <label><input type="radio" name="q4" value="anger"> I lash out</label>
+            <label><input type="radio" name="q4" value="calm"> I breathe and focus</label>
+            <label><input type="radio" name="q4" value="sadness"> I withdraw</label>
+        </div>
+
+        <div class="question">
+            <h3>5. Your ideal weekend?</h3>
+            <label><input type="radio" name="q5" value="happiness"> Hanging with friends</label>
+            <label><input type="radio" name="q5" value="mysterious"> Being alone</label>
+            <label><input type="radio" name="q5" value="passion"> Working on a project</label>
+        </div>
+
+        <div class="question">
+            <h3>6. How do you express emotions?</h3>
+            <label><input type="radio" name="q6" value="passion"> Intensely</label>
+            <label><input type="radio" name="q6" value="calm"> Quietly</label>
+            <label><input type="radio" name="q6" value="sadness"> I keep them inside</label>
+        </div>
+
+        <div class="question">
+            <h3>7. What color do you like most?</h3>
+            <label><input type="radio" name="q7" value="anger"> Red</label>
+            <label><input type="radio" name="q7" value="calm"> Blue</label>
+            <label><input type="radio" name="q7" value="mysterious"> Purple</label>
+        </div>
+
+        <div class="question">
+            <h3>8. How do you deal with conflict?</h3>
+            <label><input type="radio" name="q8" value="anger"> Confront directly</label>
+            <label><input type="radio" name="q8" value="calm"> Try to resolve peacefully</label>
+            <label><input type="radio" name="q8" value="sadness"> Avoid it</label>
+        </div>
+
+        <div class="question">
+            <h3>9. What best describes your energy?</h3>
+            <label><input type="radio" name="q9" value="passion"> Intense</label>
+            <label><input type="radio" name="q9" value="happiness"> Positive</label>
+            <label><input type="radio" name="q9" value="mysterious"> Unpredictable</label>
+        </div>
+
+        <div class="question">
+            <h3>10. How do you feel in crowds?</h3>
+            <label><input type="radio" name="q10" value="happiness"> Excited</label>
+            <label><input type="radio" name="q10" value="sadness"> Overwhelmed</label>
+            <label><input type="radio" name="q10" value="mysterious"> Observant</label>
+        </div>
+
+        <div class="question">
+            <h3>11. How do you handle change?</h3>
+            <label><input type="radio" name="q11" value="passion"> I embrace it</label>
+            <label><input type="radio" name="q11" value="calm"> I adapt slowly</label>
+            <label><input type="radio" name="q11" value="anger"> I resist it</label>
+        </div>
+
+        <div class="question">
+            <h3>12. How do you reflect on life?</h3>
+            <label><input type="radio" name="q12" value="mysterious"> Deeply</label>
+            <label><input type="radio" name="q12" value="happiness"> Optimistically</label>
+            <label><input type="radio" name="q12" value="sadness"> Emotionally</label>
+        </div>
+
+        <button type="button" onclick="calculateResult()">See My Result</button>
+    </form>
+
+    <div id="result" class="result hidden">
+        <h2 id="resultTitle"></h2>
+        <img id="resultImage" alt="Personality Image">
+        <p id="resultDescription"></p>
+    </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
